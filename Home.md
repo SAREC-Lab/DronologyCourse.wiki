@@ -13,22 +13,31 @@ go to the root directory (gettingstarted) in a terminal and run python [server.p
 
 ***
 **Step 2** : Run your drone-kit script in a separate terminal where one or more drones are flying. 
+
 Ex: `python simple_goto.py`
 
 Please refer to [multi_drones1.py](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/multiple_drones/multiple_drones1.py) file to check how each drone/vehicle sends their latitude and longitude to the server. 
 
 * connect to the server through a websocket on port 8000
+
 `from websocket import create_connection`
+
 `ws = create_connection("ws://localhost:8000")`
 
+
 import [drone_model](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/multiple_drones/drone_model.py) - this is the object that is passed over the socket. 
+
 `from drone_model import Drone_Model`
 
-* Create instance of the model/object while vehicle starts connecting to the audupilot
+
+* Create instance of the model/object while vehicle starts connecting to the autopilot
+
 `data_model = Drone_Model(instance+1,home[0],home[1])`
+
 Make sure that the first argument (drone_id for client) starts from 1. 
 
-Finally, sending data/object over the socket. Call the below function while the drone is flying and the python code is waiting for it to reach a waypoint. you can write similar fucntion based on your need and your logic to fly drones. 
+* Finally, sending data/object over the socket. Call the below function while the drone is flying and the python code is waiting for it to reach a waypoint. you can write similar fucntion based on your need and your logic to fly drones. 
+
 
 `def custom_sleep(vehicle,drone_model, sleep_time):
         current_time = 0
@@ -41,7 +50,9 @@ Finally, sending data/object over the socket. Call the below function while the 
 
 
 
+
 ***
+
 
 **Step 3** : Go to the webApp folder in the project director and open [map.html](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/webApp/map.html) file in a browser. 
 
