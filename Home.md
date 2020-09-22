@@ -54,7 +54,7 @@ Make sure that the first argument (drone_id for client) starts from 1.
 ***
 
 
-**Step 3** : Go to the webApp folder in the project director and open [map.html](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/webApp/map.html) file in a browser. 
+**Step 3** : Go to the webApp folder in the project directory and open [map.html](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/webApp/map.html) file in a browser. 
 
 _Things to remember_: 
 * Line3  [map.js](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/webApp/map.js)
