@@ -18,7 +18,7 @@ Ex: `python simple_goto.py`
 
 Please refer to [multi_drones1.py](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/multiple_drones/multiple_drones1.py) file to check how each drone/vehicle send their latitude and longitude to the server. 
 
-* connect to the server through a websocket on port 8000
+connect to the server through a websocket on port 8000
 
 `from websocket import create_connection`
 
@@ -30,13 +30,13 @@ import [drone_model](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_
 `from drone_model import Drone_Model`
 
 
-* Create instance of the model/object while vehicle starts connecting to the autopilot
+Create instance of the model/object while vehicle starts connecting to the autopilot
 
 `data_model = Drone_Model(instance+1,home[0],home[1])`
 
 Make sure that the first argument (drone_id for client) starts from 1. 
 
-* Finally, sending data/object over the socket. Call the below function while the drone is flying and the python code is waiting for it to reach a waypoint. you can write similar fucntion based on your need and your logic to fly drones. 
+Finally, sending data/object over the socket. Call the below function while the drone is flying and the python code is waiting for it to reach a waypoint. you can write similar fucntion based on your need and your logic to fly drones. 
 
 
 `def custom_sleep(vehicle,drone_model, sleep_time):
