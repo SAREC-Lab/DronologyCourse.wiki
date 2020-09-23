@@ -5,9 +5,11 @@ git clone -b dronekit_gettingstarted https://github.com/SAREC-Lab/DronologyCours
 
 Visualizing Drone movements on map
 
-**Step 1**: Add dependencies to run a web server. - This is only required once. 
+**Step 1**: Add dependencies to run a web server. - This is only required once.  ONLY needed if you are running on your own computer. Otherwise it is installed for you.
 
 `pip install simple-websocket-server` 
+`pip install websocket`
+`pip install websocket-client`
 
 We are using this python package to create a light-weight server. The drones will broadcast their location to this server and the client (html) will listen it to update the location of markers on the map. 
 
@@ -17,7 +19,8 @@ go to the root directory (gettingstarted) in a terminal and run python [server.p
 ***
 **Step 2** : Run your drone-kit script in a separate terminal where one or more drones are flying. 
 
-Ex: `python simple_goto.py`
+Ex: `python simple_goto.py` 
+This simple_goto.py has been modified and will work as-is.
 
 Please refer to [multiple_drones1.py](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/multiple_drones/multiple_drones1.py) file to check how each drone/vehicle send their latitude and longitude to the server. 
 
@@ -61,7 +64,7 @@ Finally, sending data/object over the socket. Call the below function while the 
 
 _Things to remember_: 
 * Line3  [map.js](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/webApp/map.js)
-`number_drones = 2 (Replace it with the number of drones you are flying in step 2)`
+`number_drones = 1 (Replace it with the number of drones you are flying in step 2)`
 
 * Line 8 - 13
 > var myLatLng = new google.maps.LatLng( 41.714469, -86.241786 )
@@ -74,7 +77,7 @@ _Things to remember_:
 Make changes to manipulate the properties of the map such as center of the map, zoom level - increase value to zoom deeper.
 
 
-`In the above code, 41.714469, -86.241786 coordinate is the center of the map and zoom level is 4.` 
+`In the above code, 41.714469, -86.241786 coordinate is the center of the map and zoom level is 17.` 
 ***
 
 
