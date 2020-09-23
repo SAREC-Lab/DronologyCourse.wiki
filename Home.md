@@ -1,10 +1,13 @@
 Welcome to the DronologyCourse wiki!
 
+If you haven't already done so:
+git clone -b dronekit_gettingstarted https://github.com/SAREC-Lab/DronologyCourse.git
+
 Visualizing Drone movements on map
 
 **Step 1**: Add dependencies to run a web server. - This is only required once. 
 
-`pip install simple-websocket-server`
+`pip install simple-websocket-server` 
 
 We are using this python package to create a light-weight server. The drones will broadcast their location to this server and the client (html) will listen it to update the location of markers on the map. 
 
