@@ -19,7 +19,7 @@ go to the root directory (gettingstarted) in a terminal and run python [server.p
 
 Ex: `python simple_goto.py`
 
-Please refer to [multi_drones1.py](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/multiple_drones/multiple_drones1.py) file to check how each drone/vehicle send their latitude and longitude to the server. 
+Please refer to [multiple_drones1.py](https://github.com/SAREC-Lab/DronologyCourse/blob/dronekit_gettingstarted/gettingstarted/multiple_drones/multiple_drones1.py) file to check how each drone/vehicle send their latitude and longitude to the server. 
 
 connect to the server through a websocket on port 8000
 
