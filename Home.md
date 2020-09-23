@@ -7,7 +7,7 @@ Visualizing Drone movements on map
 
 **Step 1**: Add dependencies to run a web server. - This is only required once.  ONLY needed if you are running on your own computer. Otherwise it is installed for you.
 
-`pip install simple-websocket-server` 
+`pip install simple_websocket_server` 
 `pip install websocket`
 `pip install websocket-client`
 
